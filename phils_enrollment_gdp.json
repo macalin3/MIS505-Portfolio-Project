@@ -1,0 +1,22 @@
+{
+  "dataset_name": "Primary Education and Economic Growth in the Philippines (2001 – 2020)",
+  "file_name": "phils_enrollment_gdp.csv",
+  "country": "Philippines",
+  "columns": [
+    {
+      "name": "Year",
+      "dtype": "int64",
+      "description": "Calendar year (2001–2020)."
+    },
+    {
+      "name": "Primary Enrollment",
+      "dtype": "float64",
+      "description": "Total number of pupils enrolled in primary education."
+    },
+    {
+      "name": "GDP_per_capita",
+      "dtype": "float64",
+      "description": "Gross Domestic Product per capita (current US$)."
+    }
+  ]
+}
